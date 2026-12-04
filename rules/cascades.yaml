@@ -1,0 +1,15 @@
+# Prescribing cascades. Only add a rule with a source.
+# Fields: id, index_class, marker_class, side_effect, action, source
+- id: ccb-diuretic
+  index_class: dihydropyridine calcium channel blocker
+  marker_class: diuretic
+  side_effect: ankle / leg swelling (oedema)
+  action: Check whether the swelling is from the calcium channel blocker before continuing the diuretic.
+  source: https://www.annfammed.org/page/press-release/prescribing-cascades-ireland
+- id: benzo-antipsychotic
+  index_class: benzodiazepine
+  marker_class: antipsychotic
+  side_effect: needs confirming from the source before use
+  action: needs source
+  source: https://www.annfammed.org/page/press-release/prescribing-cascades-ireland
+# TODO: add the remaining ThinkCascades and Irish-study cascades, each with its source.

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+# organisers' dataset: do not commit unless the rules allow it
+data/real/*
+!data/real/.gitkeep

@@ -1,0 +1,6 @@
+# Multi-drug patterns. Only add a rule with a source.
+- id: triple-whammy
+  classes: [NSAID, ACE inhibitor or ARB, diuretic]
+  risk: acute kidney injury, worse with low eGFR
+  action: Review the NSAID first.
+  source: needs citation
