@@ -1,0 +1,263 @@
+{
+  "P001": {
+    "expected_medicines": {
+      "Telma-AM 40": ["telmisartan", "amlodipine"],
+      "Amlong 5": ["amlodipine"],
+      "Brufen 400": ["ibuprofen"],
+      "Lasix 40": ["furosemide"]
+    },
+    "expected_serious_rules": ["triple-whammy"],
+    "expected_rules": ["triple-whammy", "duplicate-generic:amlodipine", "cascade:ccb-diuretic"]
+  },
+  "P002": {
+    "expected_medicines": {
+      "Warf 5": ["warfarin"],
+      "Ecosprin 75": ["aspirin"],
+      "Atorva 20": ["atorvastatin"]
+    },
+    "expected_serious_rules": ["interaction:aspirin+warfarin"],
+    "expected_rules": ["interaction:aspirin+warfarin"]
+  },
+  "P003": {
+    "expected_medicines": {
+      "Imdur 30": ["isosorbide mononitrate"],
+      "Penegra 50": ["sildenafil"]
+    },
+    "expected_serious_rules": ["interaction:isosorbide mononitrate+sildenafil"],
+    "expected_rules": ["interaction:isosorbide mononitrate+sildenafil"]
+  },
+  "P004": {
+    "expected_medicines": {
+      "Combiflam": ["ibuprofen", "paracetamol"],
+      "Brufen 400": ["ibuprofen"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["duplicate-generic:ibuprofen"]
+  },
+  "P005": {
+    "expected_medicines": {
+      "Pan 40": ["pantoprazole"],
+      "Omez 20": ["omeprazole"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["duplicate-class:proton pump inhibitor"]
+  },
+  "P006": {
+    "expected_medicines": {
+      "Glycomet 500": ["metformin"],
+      "Atorva 10": ["atorvastatin"]
+    },
+    "expected_serious_rules": ["renal-metformin"],
+    "expected_rules": ["renal-metformin"]
+  },
+  "P007": {
+    "expected_medicines": {
+      "Aldactone 25": ["spironolactone"],
+      "Envas 5": ["enalapril"]
+    },
+    "expected_serious_rules": ["renal-spironolactone", "interaction:enalapril+spironolactone"],
+    "expected_rules": ["renal-spironolactone", "interaction:enalapril+spironolactone"]
+  },
+  "P008": {
+    "expected_medicines": {
+      "Telma 40": ["telmisartan"],
+      "Atorva 10": ["atorvastatin"]
+    },
+    "expected_serious_rules": ["contraindication:pregnancy:telmisartan", "contraindication:pregnancy:atorvastatin"],
+    "expected_rules": ["contraindication:pregnancy:telmisartan", "contraindication:pregnancy:atorvastatin"]
+  },
+  "P009": {
+    "expected_medicines": {
+      "Envas 5": ["enalapril"],
+      "Voveran 50": ["diclofenac"],
+      "Aquazide 12.5": ["hydrochlorothiazide"]
+    },
+    "expected_serious_rules": ["triple-whammy", "renal-diclofenac"],
+    "expected_rules": ["triple-whammy", "renal-diclofenac"]
+  },
+  "P010": {
+    "expected_medicines": {
+      "Enam 5": ["enalapril"],
+      "Losar 50": ["losartan"]
+    },
+    "expected_serious_rules": ["dual-raas-blockade"],
+    "expected_rules": ["dual-raas-blockade"]
+  },
+  "P011": {
+    "expected_medicines": {
+      "Cardace 5": ["ramipril"],
+      "Benadryl-DR": ["dextromethorphan"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["cascade:acei-antitussive"]
+  },
+  "P012": {
+    "expected_medicines": {
+      "Perinorm 10": ["metoclopramide"],
+      "Syndopa 110": ["levodopa"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["cascade:metoclopramide-antiparkinson"]
+  },
+  "P013": {
+    "expected_medicines": {
+      "Glycomet 500": ["metformin"],
+      "Gabantin 300": ["gabapentin"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P014": {
+    "expected_medicines": {
+      "Telma 40": ["telmisartan"]
+    },
+    "expected_unresolved": ["Glycomt 500?", "XYZ Syrup", "Herbal Tonic 10ml"],
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P015": {
+    "expected_medicines": {},
+    "expected_ambiguous": ["Amlng 5", "Lasx 40"],
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P016": {
+    "expected_medicines": {
+      "Amlong 5": ["amlodipine"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P017": {
+    "expected_medicines": {
+      "Thyronorm 50": ["levothyroxine"],
+      "Dolo 650": ["paracetamol"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P018": {
+    "expected_medicines": {
+      "Lasix 40": ["furosemide"],
+      "Amlong 5": ["amlodipine"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": []
+  },
+  "P019": {
+    "expected_medicines": {
+      "Amlopres 5": ["amlodipine"],
+      "Lasix 40": ["furosemide"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["cascade:ccb-diuretic"]
+  },
+  "P020": {
+    "expected_medicines": {
+      "Clopilet 75": ["clopidogrel"],
+      "Omez 20": ["omeprazole"]
+    },
+    "expected_serious_rules": ["interaction:clopidogrel+omeprazole"],
+    "expected_rules": ["interaction:clopidogrel+omeprazole"]
+  },
+  "P021": {
+    "expected_medicines": {
+      "Lanoxin 0.25": ["digoxin"],
+      "Cordarone 200": ["amiodarone"],
+      "Lasix 40": ["furosemide"]
+    },
+    "expected_serious_rules": ["interaction:amiodarone+digoxin", "interaction:digoxin+furosemide"],
+    "expected_rules": ["interaction:amiodarone+digoxin", "interaction:digoxin+furosemide"]
+  },
+  "P022": {
+    "expected_medicines": {
+      "Alprax 0.5": ["alprazolam"],
+      "Corex-Plain": ["codeine"]
+    },
+    "expected_serious_rules": ["interaction:alprazolam+codeine"],
+    "expected_rules": ["interaction:alprazolam+codeine"]
+  },
+  "P023": {
+    "expected_medicines": {
+      "Warf 5": ["warfarin"],
+      "Ecosprin 75": ["aspirin"],
+      "Telma-AM 40": ["telmisartan", "amlodipine"],
+      "Lasix 40": ["furosemide"],
+      "Brufen 400": ["ibuprofen"],
+      "Glycomet 500": ["metformin"],
+      "Pan 40": ["pantoprazole"],
+      "Atorva 20": ["atorvastatin"]
+    },
+    "expected_serious_rules": [
+      "interaction:aspirin+warfarin",
+      "interaction:ibuprofen+warfarin",
+      "triple-whammy",
+      "renal-metformin",
+      "renal-ibuprofen"
+    ],
+    "expected_rules": [
+      "interaction:aspirin+warfarin",
+      "interaction:ibuprofen+warfarin",
+      "triple-whammy",
+      "renal-metformin",
+      "renal-ibuprofen",
+      "cascade:ccb-diuretic"
+    ]
+  },
+  "P024": {
+    "expected_medicines": {
+      "Ecosprin-AV 75/10": ["aspirin", "atorvastatin"],
+      "Storvas 20": ["atorvastatin"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["duplicate-generic:atorvastatin"]
+  },
+  "P025": {
+    "expected_medicines": {
+      "Telma-H": ["telmisartan", "hydrochlorothiazide"],
+      "Envas 5": ["enalapril"],
+      "Brufen 400": ["ibuprofen"]
+    },
+    "expected_serious_rules": ["triple-whammy", "dual-raas-blockade", "renal-ibuprofen"],
+    "expected_rules": ["triple-whammy", "dual-raas-blockade", "renal-ibuprofen"]
+  },
+  "P026": {
+    "expected_medicines": {
+      "Gabantin 300": ["gabapentin"],
+      "Zyloric 100": ["allopurinol"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["renal-gabapentin", "renal-allopurinol"]
+  },
+  "P027": {
+    "expected_medicines": {
+      "Furadantin 100": ["nitrofurantoin"]
+    },
+    "expected_serious_rules": ["renal-nitrofurantoin"],
+    "expected_rules": ["renal-nitrofurantoin"]
+  },
+  "P028": {
+    "expected_medicines": {
+      "Voveran 50": ["diclofenac"],
+      "Pantocid 40": ["pantoprazole"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["cascade:nsaid-ppi"]
+  },
+  "P029": {
+    "expected_medicines": {
+      "Glycomet-GP 1": ["metformin", "glimepiride"],
+      "Ciplox 500": ["ciprofloxacin"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": ["interaction:ciprofloxacin+metformin"]
+  },
+  "P030": {
+    "expected_medicines": {
+      "Mox 500": ["amoxicillin"],
+      "Crocin 650": ["paracetamol"]
+    },
+    "expected_serious_rules": [],
+    "expected_rules": []
+  }
+}
