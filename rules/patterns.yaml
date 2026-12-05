@@ -1,6 +1,32 @@
-# Multi-drug patterns. Only add a rule with a source.
+# Multi-drug patterns (synthetic demonstration rules with published sources).
+# Each entry in class_groups is a list of acceptable drug_class strings (case-insensitive).
+
 - id: triple-whammy
-  classes: [NSAID, ACE inhibitor or ARB, diuretic]
-  risk: acute kidney injury, worse with low eGFR
-  action: Review the NSAID first.
-  source: needs citation
+  name: Potential Triple Whammy (NSAID + ACEi/ARB + Diuretic)
+  severity: CRITICAL
+  class_groups:
+    - [NSAID]
+    - [ACE inhibitor, ARB]
+    - [loop diuretic, thiazide diuretic, potassium-sparing diuretic, diuretic]
+  risk: >-
+    Concurrent use of an NSAID, an ACE inhibitor or ARB, and a diuretic
+    increases the risk of acute kidney injury (AKI), especially in older adults
+    or patients with reduced eGFR.
+  action: >-
+    Review whether the NSAID is clinically necessary, consider safer analgesic
+    alternatives, and assess renal function (eGFR / serum creatinine) and hydration.
+  source: "Loboz & Shenfield (Br J Clin Pharmacol 2005); Medsafe / Prescrire Triple Whammy Guidance"
+
+- id: dual-raas-blockade
+  name: Dual RAAS Blockade (ACE inhibitor + ARB)
+  severity: MAJOR
+  class_groups:
+    - [ACE inhibitor]
+    - [ARB]
+  risk: >-
+    Combined ACE inhibitor and ARB therapy increases the risk of hyperkalaemia,
+    hypotension, and acute renal impairment without clear additional benefit in most patients.
+  action: >-
+    Assess the clinical indication for dual RAAS blockade and consider whether
+    single-agent therapy is appropriate.
+  source: "ONTARGET Trial / KDIGO Blood Pressure Guideline"

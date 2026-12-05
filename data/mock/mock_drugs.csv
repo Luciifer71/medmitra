@@ -1,0 +1,59 @@
+generic,drug_class,brands,components,renal_flag,pregnancy_category,source
+telmisartan,ARB,Telma|Telmikind|Tazloc|Cresar,,false,D,Synthetic Mock Reference
+amlodipine,dihydropyridine calcium channel blocker,Amlong|Amlopres|Stamlo|Amlokind,,false,C,Synthetic Mock Reference
+telmisartan+amlodipine,combination,Telma-AM|Telma AM|Amlopres-TL|Tazloc-AM,telmisartan|amlodipine,false,D,Synthetic Mock Reference
+telmisartan+hydrochlorothiazide,combination,Telma-H|Tazloc-H,telmisartan|hydrochlorothiazide,true,D,Synthetic Mock Reference
+ibuprofen,NSAID,Brufen|Ibugesic,,true,D,Synthetic Mock Reference
+paracetamol,analgesic,Dolo|Crocin|Calpol|P-500,,false,B,Synthetic Mock Reference
+ibuprofen+paracetamol,combination,Combiflam|Ibugesic Plus,ibuprofen|paracetamol,true,D,Synthetic Mock Reference
+furosemide,loop diuretic,Lasix|Frusenex,,true,C,Synthetic Mock Reference
+hydrochlorothiazide,thiazide diuretic,Aquazide|Hydride,,true,B,Synthetic Mock Reference
+chlorthalidone,thiazide diuretic,Thaloric|CTD,,true,B,Synthetic Mock Reference
+spironolactone,potassium-sparing diuretic,Aldactone|Spiromide-Plain,,true,C,Synthetic Mock Reference
+enalapril,ACE inhibitor,Envas|Enam,,true,D,Synthetic Mock Reference
+ramipril,ACE inhibitor,Cardace|Ramistar,,true,D,Synthetic Mock Reference
+losartan,ARB,Losar|Repace,,false,D,Synthetic Mock Reference
+metformin,biguanide,Glycomet|Gluconorm|Obimet,,true,B,Synthetic Mock Reference
+glimepiride,sulfonylurea,Amaryl|Glimer|Glimestar,,true,C,Synthetic Mock Reference
+metformin+glimepiride,combination,Glycomet-GP|Gluconorm-G|Amaryl M,metformin|glimepiride,true,C,Synthetic Mock Reference
+atorvastatin,statin,Atorva|Lipitor|Storvas|Tonact,,false,X,Synthetic Mock Reference
+rosuvastatin,statin,Rosuvas|Rozavel|Crestor,,true,X,Synthetic Mock Reference
+aspirin,antiplatelet,Ecosprin|Disprin|Loprin,,true,D,Synthetic Mock Reference
+clopidogrel,antiplatelet,Clopilet|Plavix|Deplatt,,false,B,Synthetic Mock Reference
+aspirin+atorvastatin,combination,Ecosprin-AV|Atorva-Asp,aspirin|atorvastatin,true,X,Synthetic Mock Reference
+warfarin,anticoagulant,Warf|Uniwarfin|Coumadin,,false,X,Synthetic Mock Reference
+enoxaparin,anticoagulant,Clexane|Lonopin,,true,B,Synthetic Mock Reference
+metoprolol,beta blocker,Betaloc|Metolar|Revelol,,false,C,Synthetic Mock Reference
+atenolol,beta blocker,Aten|Tenormin|Betacard,,true,D,Synthetic Mock Reference
+bisoprolol,beta blocker,Concor|Biselect,,true,C,Synthetic Mock Reference
+diclofenac,NSAID,Voveran|Dynapar,,true,D,Synthetic Mock Reference
+naproxen,NSAID,Naprosyn|Naxdom-Plain,,true,D,Synthetic Mock Reference
+aceclofenac,NSAID,Zerodol|Hifenac,,true,D,Synthetic Mock Reference
+pantoprazole,proton pump inhibitor,Pan|Pantop|Pantocid,,false,B,Synthetic Mock Reference
+omeprazole,proton pump inhibitor,Omez|Prilosec,,false,C,Synthetic Mock Reference
+rabeprazole,proton pump inhibitor,Rablet|Razo,,false,B,Synthetic Mock Reference
+metoclopramide,dopamine antagonist antiemetic,Perinorm|Reglan,,true,B,Synthetic Mock Reference
+domperidone,dopamine antagonist antiemetic,Domstal|Vomistop,,false,C,Synthetic Mock Reference
+levodopa,antiparkinsonian,Syndopa|Sinemet,,false,C,Synthetic Mock Reference
+pramipexole,antiparkinsonian,Pramipex|Mirapex,,true,C,Synthetic Mock Reference
+alprazolam,benzodiazepine,Alprax|Restyl|Zoldem-Plain,,false,D,Synthetic Mock Reference
+lorazepam,benzodiazepine,Ativan|Lopez,,false,D,Synthetic Mock Reference
+diazepam,benzodiazepine,Valium|Calmpose,,false,D,Synthetic Mock Reference
+risperidone,antipsychotic,Risdone|Sizodon,,true,C,Synthetic Mock Reference
+haloperidol,antipsychotic,Serenace|Haldol,,false,C,Synthetic Mock Reference
+olanzapine,antipsychotic,Oleanz|Oliza,,false,C,Synthetic Mock Reference
+codeine,antitussive,Corex-Plain|Codistar-Plain,,true,C,Synthetic Mock Reference
+dextromethorphan,antitussive,Benadryl-DR|Alex-Plain,,false,C,Synthetic Mock Reference
+gabapentin,gabapentinoid,Gabantin|Neurontin,,true,C,Synthetic Mock Reference
+pregabalin,gabapentinoid,Lyrica|Pregaba|Maxgalin,,true,C,Synthetic Mock Reference
+allopurinol,xanthine oxidase inhibitor,Zyloric|Ciploric,,true,C,Synthetic Mock Reference
+nitrofurantoin,urinary antibiotic,Furadantin|Martifur,,true,B,Synthetic Mock Reference
+ciprofloxacin,fluoroquinolone,Ciplox|Cifran,,true,C,Synthetic Mock Reference
+azithromycin,macrolide,Azee|Azithral|Zithromax,,false,B,Synthetic Mock Reference
+amoxicillin,penicillin,Mox|Novamox|Amoxil,,true,B,Synthetic Mock Reference
+levothyroxine,thyroid hormone,Thyronorm|Eltroxin,,false,A,Synthetic Mock Reference
+digoxin,cardiac glycoside,Lanoxin|Dixit,,true,C,Synthetic Mock Reference
+amiodarone,antiarrhythmic,Cordarone|Tachyra,,false,D,Synthetic Mock Reference
+sildenafil,PDE5 inhibitor,Viagra|Penegra|Assurans,,false,B,Synthetic Mock Reference
+isosorbide mononitrate,nitrate,Imdur|Monotrate|Ismo,,false,C,Synthetic Mock Reference
+insulin glargine,insulin,Lantus|Basalog,,false,C,Synthetic Mock Reference

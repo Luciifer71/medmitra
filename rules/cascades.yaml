@@ -1,15 +1,68 @@
-# Prescribing cascades. Only add a rule with a source.
-# Fields: id, index_class, marker_class, side_effect, action, source
+# Prescribing cascades (synthetic demonstration rules with published sources).
+# Fields: id, name, index_classes, marker_classes, side_effect, action, source
+
 - id: ccb-diuretic
-  index_class: dihydropyridine calcium channel blocker
-  marker_class: diuretic
-  side_effect: ankle / leg swelling (oedema)
-  action: Check whether the swelling is from the calcium channel blocker before continuing the diuretic.
-  source: https://www.annfammed.org/page/press-release/prescribing-cascades-ireland
+  name: CCB-Induced Peripheral Oedema -> Diuretic Cascade
+  index_classes:
+    - dihydropyridine calcium channel blocker
+    - calcium channel blocker
+  marker_classes:
+    - loop diuretic
+    - thiazide diuretic
+    - diuretic
+  side_effect: peripheral oedema (ankle / leg swelling)
+  action: >-
+    Possible prescribing cascade — clinician review required. Review whether
+    peripheral oedema may be related to the calcium channel blocker and assess
+    the clinical indication for the diuretic.
+  source: "ThinkCascades (McCarthy et al., Drugs Aging 2022) & Irish Prescribing Cascades Study (Ann Fam Med)"
+
+- id: acei-antitussive
+  name: ACE Inhibitor Cough -> Antitussive Cascade
+  index_classes:
+    - ACE inhibitor
+  marker_classes:
+    - antitussive
+  side_effect: dry cough
+  action: >-
+    Possible prescribing cascade — clinician review required. Consider verifying
+    whether persistent cough is an ACE-inhibitor adverse effect before continuing
+    an antitussive.
+  source: "ThinkCascades (McCarthy et al., Drugs Aging 2022)"
+
+- id: metoclopramide-antiparkinson
+  name: Metoclopramide Extrapyramidal Symptoms -> Antiparkinson Cascade
+  index_classes:
+    - dopamine antagonist antiemetic
+  marker_classes:
+    - antiparkinsonian
+  side_effect: drug-induced parkinsonism / extrapyramidal symptoms
+  action: >-
+    Possible prescribing cascade — clinician review required. Assess whether
+    parkinsonian symptoms could be secondary to dopamine-antagonist therapy.
+  source: "ThinkCascades (McCarthy et al., Drugs Aging 2022)"
+
+- id: nsaid-ppi
+  name: NSAID GI Irritation -> Proton Pump Inhibitor Cascade
+  index_classes:
+    - NSAID
+  marker_classes:
+    - proton pump inhibitor
+  side_effect: dyspepsia / gastrointestinal irritation
+  action: >-
+    Possible prescribing cascade — clinician review required. Review ongoing
+    clinical need for the NSAID and whether the PPI was added for gastroprotection
+    or NSAID-related dyspepsia.
+  source: "ThinkCascades (McCarthy et al., Drugs Aging 2022)"
+
 - id: benzo-antipsychotic
-  index_class: benzodiazepine
-  marker_class: antipsychotic
-  side_effect: needs confirming from the source before use
-  action: needs source
-  source: https://www.annfammed.org/page/press-release/prescribing-cascades-ireland
-# TODO: add the remaining ThinkCascades and Irish-study cascades, each with its source.
+  name: Benzodiazepine Paradoxical Agitation -> Antipsychotic Cascade
+  index_classes:
+    - benzodiazepine
+  marker_classes:
+    - antipsychotic
+  side_effect: paradoxical agitation or delirium
+  action: >-
+    Possible prescribing cascade — clinician review required. Assess whether
+    agitation or behavioural symptoms followed benzodiazepine initiation.
+  source: "Irish National Prescribing Cascades Study (Ann Fam Med)"

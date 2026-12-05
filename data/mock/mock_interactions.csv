@@ -1,0 +1,22 @@
+drug_a,drug_b,severity,description,source
+warfarin,aspirin,CRITICAL,Concurrent warfarin and aspirin markedly increases risk of major gastrointestinal and intracranial bleeding.,Synthetic Mock Reference (BNF/Lexicomp-style)
+warfarin,ibuprofen,CRITICAL,NSAIDs with warfarin substantially increase bleeding risk and may cause GI mucosal injury.,Synthetic Mock Reference
+warfarin,diclofenac,CRITICAL,NSAIDs with warfarin substantially increase bleeding risk.,Synthetic Mock Reference
+sildenafil,isosorbide mononitrate,CRITICAL,Concurrent PDE5 inhibitor and organic nitrate can cause severe life-threatening hypotension.,Synthetic Mock Reference
+digoxin,amiodarone,CRITICAL,Amiodarone increases serum digoxin concentrations and risk of digoxin toxicity.,Synthetic Mock Reference
+enalapril,spironolactone,MAJOR,ACE inhibitor with potassium-sparing diuretic increases risk of severe hyperkalaemia.,Synthetic Mock Reference
+ramipril,spironolactone,MAJOR,ACE inhibitor with potassium-sparing diuretic increases risk of severe hyperkalaemia.,Synthetic Mock Reference
+telmisartan,spironolactone,MAJOR,ARB with potassium-sparing diuretic increases risk of hyperkalaemia.,Synthetic Mock Reference
+losartan,spironolactone,MAJOR,ARB with potassium-sparing diuretic increases risk of hyperkalaemia.,Synthetic Mock Reference
+clopidogrel,omeprazole,MAJOR,Omeprazole inhibits CYP2C19 activation of clopidogrel and may reduce antiplatelet efficacy.,Synthetic Mock Reference
+digoxin,furosemide,MAJOR,Loop diuretic-induced hypokalaemia predisposes to digoxin toxicity.,Synthetic Mock Reference
+metformin,ciprofloxacin,MODERATE,Fluoroquinolones may alter blood glucose control in patients taking oral hypoglycaemics.,Synthetic Mock Reference
+aspirin,ibuprofen,MODERATE,Ibuprofen may interfere with the antiplatelet effect of low-dose aspirin and increases GI bleeding risk.,Synthetic Mock Reference
+ibuprofen,enalapril,MODERATE,NSAIDs may attenuate the antihypertensive effect of ACE inhibitors and impair renal function.,Synthetic Mock Reference
+ibuprofen,telmisartan,MODERATE,NSAIDs may attenuate the antihypertensive effect of ARBs and reduce renal perfusion.,Synthetic Mock Reference
+ibuprofen,furosemide,MODERATE,NSAIDs may reduce the natriuretic and diuretic efficacy of loop diuretics.,Synthetic Mock Reference
+amlodipine,simvastatin,MODERATE,Amlodipine increases exposure to simvastatin.,Synthetic Mock Reference
+metoprolol,diltiazem,MAJOR,Additive AV nodal blockade and negative inotropic effects.,Synthetic Mock Reference
+alprazolam,codeine,CRITICAL,Concurrent benzodiazepine and opioid increases risk of profound sedation and respiratory depression.,Synthetic Mock Reference
+lorazepam,codeine,CRITICAL,Concurrent benzodiazepine and opioid increases risk of profound sedation and respiratory depression.,Synthetic Mock Reference
+metformin,furosemide,MINOR,Furosemide may slightly increase blood glucose and affect metformin levels; monitor glycaemic control.,Synthetic Mock Reference

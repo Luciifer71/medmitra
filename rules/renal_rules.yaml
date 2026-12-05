@@ -1,0 +1,81 @@
+# Renal dose-adjustment reference rules (synthetic demonstration rules with sources).
+# Checked only when patient eGFR is available and valid.
+
+- id: renal-metformin
+  generic: metformin
+  egfr_threshold: 45
+  severity: MAJOR
+  condition: "eGFR < 45 mL/min/1.73m2"
+  action: >-
+    Review metformin dosing and renal function; dose reduction or discontinuation
+    is recommended if eGFR falls below 30-45 mL/min/1.73m2 due to lactic acidosis risk.
+  source: "FDA Metformin Label / KDIGO Diabetes in CKD Guideline"
+
+- id: renal-ibuprofen
+  generic: ibuprofen
+  egfr_threshold: 60
+  severity: MAJOR
+  condition: "eGFR < 60 mL/min/1.73m2"
+  action: >-
+    Review NSAID use in reduced kidney function; NSAIDs can reduce renal blood flow
+    and worsen eGFR. Consider safer analgesic options.
+  source: "KDIGO CKD Evaluation & Management Guideline"
+
+- id: renal-diclofenac
+  generic: diclofenac
+  egfr_threshold: 60
+  severity: MAJOR
+  condition: "eGFR < 60 mL/min/1.73m2"
+  action: >-
+    Review systemic NSAID use in reduced kidney function due to nephrotoxicity risk.
+  source: "KDIGO CKD Evaluation & Management Guideline"
+
+- id: renal-gabapentin
+  generic: gabapentin
+  egfr_threshold: 60
+  severity: MODERATE
+  condition: "eGFR < 60 mL/min/1.73m2"
+  action: >-
+    Consider verifying gabapentin dose against renal function; gabapentin is renally
+    cleared and accumulates when eGFR is reduced.
+  source: "FDA Gabapentin Prescribing Information"
+
+- id: renal-spironolactone
+  generic: spironolactone
+  egfr_threshold: 30
+  severity: CRITICAL
+  condition: "eGFR < 30 mL/min/1.73m2"
+  action: >-
+    Review spironolactone urgently in severe renal impairment due to high risk of
+    hyperkalaemia and worsening renal function.
+  source: "FDA Spironolactone Label / KDIGO Guideline"
+
+- id: renal-nitrofurantoin
+  generic: nitrofurantoin
+  egfr_threshold: 30
+  severity: MAJOR
+  condition: "eGFR < 30 mL/min/1.73m2"
+  action: >-
+    Review nitrofurantoin use when eGFR < 30 mL/min/1.73m2; urinary concentrations
+    may be subtherapeutic and toxicity risk increases.
+  source: "AGS Beers Criteria / FDA Label"
+
+- id: renal-allopurinol
+  generic: allopurinol
+  egfr_threshold: 60
+  severity: MODERATE
+  condition: "eGFR < 60 mL/min/1.73m2"
+  action: >-
+    Consider verifying allopurinol starting/maintenance dose against eGFR to reduce
+    risk of accumulation and hypersensitivity reactions.
+  source: "ACR Gout Guideline / FDA Allopurinol Label"
+
+- id: renal-enoxaparin
+  generic: enoxaparin
+  egfr_threshold: 30
+  severity: MAJOR
+  condition: "eGFR < 30 mL/min/1.73m2"
+  action: >-
+    Review enoxaparin dosing in severe renal impairment due to reduced clearance
+    and increased bleeding risk.
+  source: "FDA Enoxaparin Prescribing Information"

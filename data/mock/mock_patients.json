@@ -1,0 +1,404 @@
+[
+  {
+    "patient_id": "P001",
+    "label": "Patient #001 (Demo Worked Example)",
+    "age": 72,
+    "weight": 68,
+    "egfr": 42,
+    "pregnant": false,
+    "diagnoses": ["Hypertension", "Pedal oedema (March)"],
+    "medicines": [
+      {"raw_text": "Telma-AM 40", "date": "January", "prescriber": "Cardiologist"},
+      {"raw_text": "Amlong 5", "prescriber": "GP"},
+      {"raw_text": "Brufen 400", "prescriber": "Orthopaedic"},
+      {"raw_text": "Lasix 40", "date": "April", "prescriber": "GP"}
+    ]
+  },
+  {
+    "patient_id": "P002",
+    "label": "Warfarin + Aspirin Critical Interaction",
+    "age": 69,
+    "weight": 71,
+    "egfr": 65,
+    "pregnant": false,
+    "diagnoses": ["Atrial fibrillation", "Coronary artery disease"],
+    "medicines": [
+      {"raw_text": "Warf 5", "date": "2026-01-10"},
+      {"raw_text": "Ecosprin 75", "date": "2026-02-15"},
+      {"raw_text": "Atorva 20", "date": "2026-01-10"}
+    ]
+  },
+  {
+    "patient_id": "P003",
+    "label": "Nitrate + PDE5i Critical Interaction",
+    "age": 64,
+    "weight": 78,
+    "egfr": 72,
+    "pregnant": false,
+    "diagnoses": ["Stable angina"],
+    "medicines": [
+      {"raw_text": "Imdur 30", "date": "2026-01-05"},
+      {"raw_text": "Penegra 50", "date": "2026-03-01"}
+    ]
+  },
+  {
+    "patient_id": "P004",
+    "label": "Hidden Duplicate Ibuprofen via Combiflam",
+    "age": 48,
+    "weight": 66,
+    "egfr": 88,
+    "pregnant": false,
+    "diagnoses": ["Knee osteoarthritis"],
+    "medicines": [
+      {"raw_text": "Combiflam", "date": "2026-02-01"},
+      {"raw_text": "Brufen 400", "date": "2026-02-05"}
+    ]
+  },
+  {
+    "patient_id": "P005",
+    "label": "Duplicate PPI Class Therapy",
+    "age": 55,
+    "weight": 62,
+    "egfr": 80,
+    "pregnant": false,
+    "diagnoses": ["GERD"],
+    "medicines": [
+      {"raw_text": "Pan 40", "date": "2026-01-12"},
+      {"raw_text": "Omez 20", "date": "2026-02-20"}
+    ]
+  },
+  {
+    "patient_id": "P006",
+    "label": "Renal Metformin Alert (eGFR 35)",
+    "age": 70,
+    "weight": 64,
+    "egfr": 35,
+    "pregnant": false,
+    "diagnoses": ["Type 2 diabetes", "CKD Stage 3b"],
+    "medicines": [
+      {"raw_text": "Glycomet 500", "date": "2026-01-20"},
+      {"raw_text": "Atorva 10", "date": "2026-01-20"}
+    ]
+  },
+  {
+    "patient_id": "P007",
+    "label": "Renal Spironolactone Critical (eGFR 24)",
+    "age": 76,
+    "weight": 58,
+    "egfr": 24,
+    "pregnant": false,
+    "diagnoses": ["Heart failure", "CKD Stage 4"],
+    "medicines": [
+      {"raw_text": "Aldactone 25", "date": "2026-02-10"},
+      {"raw_text": "Envas 5", "date": "2026-01-15"}
+    ]
+  },
+  {
+    "patient_id": "P008",
+    "label": "Pregnancy Contraindication (Telmisartan + Atorvastatin)",
+    "age": 29,
+    "weight": 59,
+    "egfr": 105,
+    "pregnant": true,
+    "diagnoses": ["Chronic hypertension", "Pregnancy"],
+    "medicines": [
+      {"raw_text": "Telma 40", "date": "2026-01-01"},
+      {"raw_text": "Atorva 10", "date": "2026-01-01"}
+    ]
+  },
+  {
+    "patient_id": "P009",
+    "label": "Triple Whammy (Enalapril + Diclofenac + Hydrochlorothiazide)",
+    "age": 68,
+    "weight": 70,
+    "egfr": 48,
+    "pregnant": false,
+    "diagnoses": ["Hypertension", "Back pain"],
+    "medicines": [
+      {"raw_text": "Envas 5", "date": "2026-01-05"},
+      {"raw_text": "Voveran 50", "date": "2026-03-10"},
+      {"raw_text": "Aquazide 12.5", "date": "2026-01-05"}
+    ]
+  },
+  {
+    "patient_id": "P010",
+    "label": "Dual RAAS Blockade (Enalapril + Losartan)",
+    "age": 66,
+    "weight": 74,
+    "egfr": 54,
+    "pregnant": false,
+    "diagnoses": ["Hypertension", "Diabetic nephropathy"],
+    "medicines": [
+      {"raw_text": "Enam 5", "date": "2026-01-10"},
+      {"raw_text": "Losar 50", "date": "2026-02-14"}
+    ]
+  },
+  {
+    "patient_id": "P011",
+    "label": "ACEi Cough -> Antitussive Cascade",
+    "age": 62,
+    "weight": 67,
+    "egfr": 76,
+    "pregnant": false,
+    "diagnoses": ["Hypertension", "Dry cough"],
+    "medicines": [
+      {"raw_text": "Cardace 5", "date": "2026-01-10"},
+      {"raw_text": "Benadryl-DR", "date": "2026-02-20"}
+    ]
+  },
+  {
+    "patient_id": "P012",
+    "label": "Metoclopramide -> Levodopa Cascade",
+    "age": 74,
+    "weight": 60,
+    "egfr": 68,
+    "pregnant": false,
+    "diagnoses": ["Gastroparesis", "Parkinsonism"],
+    "medicines": [
+      {"raw_text": "Perinorm 10", "date": "2026-01-05"},
+      {"raw_text": "Syndopa 110", "date": "2026-03-15"}
+    ]
+  },
+  {
+    "patient_id": "P013",
+    "label": "Missing eGFR Skips Renal Check",
+    "age": 67,
+    "weight": 65,
+    "egfr": null,
+    "pregnant": false,
+    "diagnoses": ["Type 2 diabetes"],
+    "medicines": [
+      {"raw_text": "Glycomet 500", "date": "2026-01-10"},
+      {"raw_text": "Gabantin 300", "date": "2026-02-01"}
+    ]
+  },
+  {
+    "patient_id": "P014",
+    "label": "Unresolved Local Brands & Ambiguous Misspellings",
+    "age": 60,
+    "weight": 70,
+    "egfr": 70,
+    "pregnant": false,
+    "diagnoses": ["Hypertension"],
+    "medicines": [
+      {"raw_text": "Telma 40", "date": "2026-01-01"},
+      {"raw_text": "Glycomt 500?", "date": "2026-02-01"},
+      {"raw_text": "XYZ Syrup", "date": "2026-02-05"},
+      {"raw_text": "Herbal Tonic 10ml", "date": "2026-02-10"}
+    ]
+  },
+  {
+    "patient_id": "P015",
+    "label": "Fuzzy/Phonetic Misspelling (Amlng / Lasx)",
+    "age": 63,
+    "weight": 69,
+    "egfr": 75,
+    "pregnant": false,
+    "diagnoses": ["Hypertension"],
+    "medicines": [
+      {"raw_text": "Amlng 5", "date": "2026-01-01"},
+      {"raw_text": "Lasx 40", "date": "2026-02-01"}
+    ]
+  },
+  {
+    "patient_id": "P016",
+    "label": "Invalid Patient Values (Negative Age & Invalid eGFR)",
+    "age": -5,
+    "weight": -10,
+    "egfr": 250,
+    "pregnant": false,
+    "diagnoses": ["Hypertension"],
+    "medicines": [
+      {"raw_text": "Amlong 5", "date": "2026-01-01"}
+    ]
+  },
+  {
+    "patient_id": "P017",
+    "label": "No Findings Case (Paracetamol + Levothyroxine)",
+    "age": 42,
+    "weight": 61,
+    "egfr": 95,
+    "pregnant": false,
+    "diagnoses": ["Hypothyroidism"],
+    "medicines": [
+      {"raw_text": "Thyronorm 50", "date": "2026-01-01"},
+      {"raw_text": "Dolo 650", "date": "2026-02-01"}
+    ]
+  },
+  {
+    "patient_id": "P018",
+    "label": "Negative Cascade Case (Reverse Chronology: Furosemide before Amlodipine)",
+    "age": 68,
+    "weight": 72,
+    "egfr": 68,
+    "pregnant": false,
+    "diagnoses": ["Heart failure", "Hypertension"],
+    "medicines": [
+      {"raw_text": "Lasix 40", "date": "2026-01-05"},
+      {"raw_text": "Amlong 5", "date": "2026-04-10"}
+    ]
+  },
+  {
+    "patient_id": "P019",
+    "label": "Cascade Without Prescription Dates (Limitation Disclosed)",
+    "age": 71,
+    "weight": 66,
+    "egfr": 65,
+    "pregnant": false,
+    "diagnoses": ["Hypertension"],
+    "medicines": [
+      {"raw_text": "Amlopres 5"},
+      {"raw_text": "Lasix 40"}
+    ]
+  },
+  {
+    "patient_id": "P020",
+    "label": "Clopidogrel + Omeprazole Interaction",
+    "age": 66,
+    "weight": 73,
+    "egfr": 72,
+    "pregnant": false,
+    "diagnoses": ["Post-PCI", "Gastritis"],
+    "medicines": [
+      {"raw_text": "Clopilet 75", "date": "2026-01-10"},
+      {"raw_text": "Omez 20", "date": "2026-01-15"}
+    ]
+  },
+  {
+    "patient_id": "P021",
+    "label": "Digoxin + Amiodarone + Furosemide (Critical + Major)",
+    "age": 78,
+    "weight": 57,
+    "egfr": 44,
+    "pregnant": false,
+    "diagnoses": ["Atrial fibrillation", "Heart failure"],
+    "medicines": [
+      {"raw_text": "Lanoxin 0.25", "date": "2026-01-05"},
+      {"raw_text": "Cordarone 200", "date": "2026-02-01"},
+      {"raw_text": "Lasix 40", "date": "2026-01-05"}
+    ]
+  },
+  {
+    "patient_id": "P022",
+    "label": "Alprazolam + Codeine Critical CNS Depression",
+    "age": 73,
+    "weight": 62,
+    "egfr": 70,
+    "pregnant": false,
+    "diagnoses": ["Insomnia", "Cough"],
+    "medicines": [
+      {"raw_text": "Alprax 0.5", "date": "2026-01-01"},
+      {"raw_text": "Corex-Plain", "date": "2026-02-01"}
+    ]
+  },
+  {
+    "patient_id": "P023",
+    "label": "Polypharmacy >= 8 Drugs (Alert Budget Stress Test)",
+    "age": 79,
+    "weight": 65,
+    "egfr": 38,
+    "pregnant": false,
+    "diagnoses": ["CAD", "Diabetes", "AFib", "OA", "GERD"],
+    "medicines": [
+      {"raw_text": "Warf 5", "date": "2026-01-01"},
+      {"raw_text": "Ecosprin 75", "date": "2026-01-01"},
+      {"raw_text": "Telma-AM 40", "date": "2026-01-05"},
+      {"raw_text": "Lasix 40", "date": "2026-03-10"},
+      {"raw_text": "Brufen 400", "date": "2026-02-15"},
+      {"raw_text": "Glycomet 500", "date": "2026-01-01"},
+      {"raw_text": "Pan 40", "date": "2026-01-01"},
+      {"raw_text": "Atorva 20", "date": "2026-01-01"}
+    ]
+  },
+  {
+    "patient_id": "P024",
+    "label": "Hidden Duplicate Aspirin + Atorvastatin (Ecosprin-AV + Atorva)",
+    "age": 61,
+    "weight": 76,
+    "egfr": 82,
+    "pregnant": false,
+    "diagnoses": ["Dyslipidaemia", "CAD"],
+    "medicines": [
+      {"raw_text": "Ecosprin-AV 75/10", "date": "2026-01-10"},
+      {"raw_text": "Storvas 20", "date": "2026-02-10"}
+    ]
+  },
+  {
+    "patient_id": "P025",
+    "label": "Telma-H + Brufen + Envas (Triple Whammy + Dual RAAS)",
+    "age": 74,
+    "weight": 63,
+    "egfr": 52,
+    "pregnant": false,
+    "diagnoses": ["Hypertension", "Arthritis"],
+    "medicines": [
+      {"raw_text": "Telma-H", "date": "2026-01-01"},
+      {"raw_text": "Envas 5", "date": "2026-01-15"},
+      {"raw_text": "Brufen 400", "date": "2026-02-01"}
+    ]
+  },
+  {
+    "patient_id": "P026",
+    "label": "Gabapentin + Allopurinol Renal Check (eGFR 40)",
+    "age": 69,
+    "weight": 71,
+    "egfr": 40,
+    "pregnant": false,
+    "diagnoses": ["Neuropathy", "Gout"],
+    "medicines": [
+      {"raw_text": "Gabantin 300", "date": "2026-01-10"},
+      {"raw_text": "Zyloric 100", "date": "2026-01-10"}
+    ]
+  },
+  {
+    "patient_id": "P027",
+    "label": "Nitrofurantoin Renal Alert (eGFR 25)",
+    "age": 75,
+    "weight": 56,
+    "egfr": 25,
+    "pregnant": false,
+    "diagnoses": ["UTI", "CKD Stage 4"],
+    "medicines": [
+      {"raw_text": "Furadantin 100", "date": "2026-03-01"}
+    ]
+  },
+  {
+    "patient_id": "P028",
+    "label": "NSAID -> PPI Cascade",
+    "age": 58,
+    "weight": 68,
+    "egfr": 84,
+    "pregnant": false,
+    "diagnoses": ["Osteoarthritis", "Dyspepsia"],
+    "medicines": [
+      {"raw_text": "Voveran 50", "date": "2026-01-10"},
+      {"raw_text": "Pantocid 40", "date": "2026-02-15"}
+    ]
+  },
+  {
+    "patient_id": "P029",
+    "label": "Metformin + Glimepiride Combination + Ciprofloxacin",
+    "age": 59,
+    "weight": 74,
+    "egfr": 68,
+    "pregnant": false,
+    "diagnoses": ["Type 2 diabetes", "UTI"],
+    "medicines": [
+      {"raw_text": "Glycomet-GP 1", "date": "2026-01-01"},
+      {"raw_text": "Ciplox 500", "date": "2026-03-01"}
+    ]
+  },
+  {
+    "patient_id": "P030",
+    "label": "Safe Negative Control (Amoxicillin + Paracetamol)",
+    "age": 34,
+    "weight": 65,
+    "egfr": 100,
+    "pregnant": false,
+    "diagnoses": ["Acute pharyngitis"],
+    "medicines": [
+      {"raw_text": "Mox 500", "date": "2026-03-05"},
+      {"raw_text": "Crocin 650", "date": "2026-03-05"}
+    ]
+  }
+]
