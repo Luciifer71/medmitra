@@ -1,4 +1,4 @@
-from rxlens.models import Severity
+from medmitra.models import Severity
 
 
 def test_severity_order():

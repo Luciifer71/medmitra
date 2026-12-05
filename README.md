@@ -1,8 +1,8 @@
-# RxLens
+# MedMitra
 
-**See the whole prescription.**
+**Your second pair of eyes on every prescription.**
 
-RxLens is a medication safety second pair of eyes for Indian district hospitals. Give it a patient's full medicine list (messy brand names, misspellings, combination pills) and basic details (age, kidney function, pregnancy). It returns the few safety issues that matter, each with a severity, a suggested action and the reasoning behind it.
+MedMitra is a medication safety second pair of eyes for Indian district hospitals. Give it a patient's full medicine list (messy brand names, misspellings, combination pills) and basic details (age, kidney function, pregnancy). It returns the few safety issues that matter, each with a severity, a suggested action and the reasoning behind it.
 
 Built for ZENITH 2K26, problem statement HC-04.
 
@@ -14,7 +14,7 @@ Built for ZENITH 2K26, problem statement HC-04.
 - **Honest coverage:** lists every medicine it could not identify. It never says a list is "safe".
 - **Rules decide, AI only rewords:** every alert comes from reference tables and cited rule files.
 
-> RxLens is a decision aid. A clinician makes the final decision.
+> MedMitra is a decision aid. A clinician makes the final decision.
 
 ## Status
 
@@ -23,8 +23,8 @@ Early prototype. Currently runs on mock data made by the team for testing, not o
 ## Project layout
 
 ```
-rxlens/          core engine (adapter, resolver, checkers, ranker, explainer)
-rxlens/checkers/ one module per safety check
+medmitra/          core engine (adapter, resolver, checkers, ranker, explainer)
+medmitra/checkers/ one module per safety check
 rules/           cascade and multi-drug rules, each with its source
 data/mock/       test data made by the team
 data/real/       organisers' dataset (not committed)

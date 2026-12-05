@@ -13,7 +13,7 @@ Give this whole file to any AI assistant before working on this project. Read it
 - Round 2 (on-site, MLRIT Hyderabad, 18-19 Dec 2026): build a working prototype in 2 days and present to a jury.
 - Long-term goal: a tool that real doctors and pharmacists in Indian district hospitals could actually use, not just a demo.
 
-Working name: **Cascade Hunter** (can change).
+Product name: **MedMitra**.
 
 ---
 
